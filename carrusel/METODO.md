@@ -1,7 +1,7 @@
 # Método «Una clase» — receta para repetir un carrusel
 
 > Primera vez usado: «¿Por qué Colombia marcha el 19 de noviembre?» (publicado el 19 nov. 2026). Sigue siendo piloto: se pule en cada uso.
-> **Para ahorrar tokens, una sesión nueva lee SOLO este archivo** y, cuando lo necesite, `TABLERO.md` (reglas de contenido) y `panorama/marcha.cjs` (la plantilla de código). No hace falta leer PANORAMA, SISTEMA ni EXPLORACION.
+> **Para ahorrar tokens, una sesión nueva lee SOLO este archivo** y, cuando lo necesite, `TABLERO.md` (reglas de contenido) y `panorama/marcha.cjs` (la plantilla de código). Los bocetos viejos del tablero se borraron el 5 dic. 2026 (siguen en el historial de Git).
 
 ## Mensaje para abrir una sesión nueva
 

@@ -30,7 +30,7 @@ Mínimo 5 láminas (gancho, qué pasa, tensión, pregunta, fuentes); máximo 10.
 
 ## 3. Catálogo de sketches
 
-Cada lámina usa **un** tipo. Jerarquía visual de la sección 14 de PANORAMA.md: cinta → palabra clave resaltada → íconos → frases → flechas.
+Cada lámina usa **un** tipo. Jerarquía visual (método sketchnote, Mike Rohde, *The Sketchnote Handbook*, 2012): etiqueta → palabra clave resaltada → íconos de marcador (contorno negro, un relleno azul) → frases en letra de mano → flechas de lectura.
 
 | Tipo | Forma | Sirve para |
 |---|---|---|
@@ -42,8 +42,9 @@ Cada lámina usa **un** tipo. Jerarquía visual de la sección 14 de PANORAMA.md
 | **pirámide** | capas de abajo (muchos) a arriba (pocos) | reparto, desigualdad |
 | **cifra** | un número enorme con su unidad y una frase | un dato que golpea |
 | **línea de tiempo** | raya con puntos y años; el último punto vacío es hoy | patrón histórico |
-| **mapa** | mapa con indicativos y leyenda (sección 15 de PANORAMA.md) | dónde pasa |
+| **mapa** | mapa con indicativos: sombreado, pines, flecha, escala y norte; todo indicativo lleva leyenda | dónde pasa |
 | **cita** | libro o documento abierto y la cita literal entre comillas | ley, Constitución, testimonio |
+| **dicho · hecho** | tabla de dos columnas: lo que se dice (entre comillas) · lo que pasó | desmontar excusas o mitos |
 | **pregunta grande** | un «?» enorme y dos o tres caminos posibles | cierre abierto |
 
 ## 4. Lente crítica (sin nombrarla)
